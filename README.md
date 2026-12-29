@@ -9,8 +9,9 @@
 <br /><br />
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_Online-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://marcos-d2.github.io/myportfolio/)
+[![Currículo PDF](https://img.shields.io/badge/Curr%C3%ADculo_PDF-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://marcos-d2.github.io/myportfolio/assets/Curriculo_Marcos_Filipi.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mfmarcos)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:marcosoliveiira121@outlook.com)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:marcosoliveiirafilipi121@outlook.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marcx_ol/)
 ![Visitantes](https://komarev.com/ghpvc/?username=Marcos-d2&color=4F46E5&style=for-the-badge&label=VISITANTES)
 
