@@ -36,50 +36,74 @@ Olá! Sou **Marcos Filipi**, estudante de **Análise e Desenvolvimento de Sistem
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Marcos-d2/finflow-dashboard">FinFlow Dashboard</a></h3>
+      <h3><a href="https://github.com/Marcos-d2/helpdesk-hub">HelpDesk Hub</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/helpdesk-hub/">Demo ↗</a></h3>
+      <p>
+        <a href="https://github.com/Marcos-d2/helpdesk-hub/actions/workflows/ci.yml">
+          <img src="https://github.com/Marcos-d2/helpdesk-hub/actions/workflows/ci.yml/badge.svg" alt="CI HelpDesk Hub" />
+        </a>
+      </p>
+      <p>Service Desk TI (N1/N2) com motor automático de cálculo de SLA por prioridade, escalonamento, histórico técnico, exportação CSV e Base de Conhecimento (Runbooks).</p>
+      <p><code>React 19</code> · <code>TypeScript</code> · <code>Tailwind v4</code> · <code>SLA</code> · <code>Vitest</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Marcos-d2/sysguard-monitor">SysGuard Monitor</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/sysguard-monitor/">Demo ↗</a></h3>
+      <p>
+        <a href="https://github.com/Marcos-d2/sysguard-monitor/actions/workflows/ci.yml">
+          <img src="https://github.com/Marcos-d2/sysguard-monitor/actions/workflows/ci.yml/badge.svg" alt="CI SysGuard" />
+        </a>
+      </p>
+      <p>CLI em Python para monitoramento HTTP/TCP, diagnóstico local (CPU, RAM, disco), histórico SQLite de Uptime com abertura de incidentes e geração de Status Page HTML.</p>
+      <p><code>Python 3.12</code> · <code>SQLite</code> · <code>HTTP/TCP</code> · <code>Pytest</code> · <code>Ruff</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Marcos-d2/docflow-ai-automation">DocFlow AI Automation</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/docflow-ai/">Demo ↗</a></h3>
+      <p>
+        <a href="https://github.com/Marcos-d2/docflow-ai-automation/actions/workflows/ci.yml">
+          <img src="https://github.com/Marcos-d2/docflow-ai-automation/actions/workflows/ci.yml/badge.svg" alt="CI DocFlow AI" />
+        </a>
+      </p>
+      <p>Motor de workflows e triagem inteligente de documentos com mascaramento automático LGPD (CPF, e-mail, telefone), gate de aprovação humana e auditoria em SQLite.</p>
+      <p><code>Node.js 22</code> · <code>TypeScript</code> · <code>Zod</code> · <code>LGPD</code> · <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Marcos-d2/finflow-dashboard">FinFlow Dashboard</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/finflow/">Demo ↗</a></h3>
       <p>
         <a href="https://github.com/Marcos-d2/finflow-dashboard/actions/workflows/ci.yml">
           <img src="https://github.com/Marcos-d2/finflow-dashboard/actions/workflows/ci.yml/badge.svg" alt="CI FinFlow" />
         </a>
       </p>
-      <p>Dashboard interativo de controle de fluxo de caixa, metas patrimoniais e simulador de juros compostos com gráficos SVG responsivos, importação/exportação CSV e tema claro/escuro.</p>
+      <p>Dashboard interativo de fluxo de caixa, metas patrimoniais e simulador de juros compostos com gráficos SVG responsivos, importação/exportação CSV e tema claro/escuro.</p>
       <p><code>React 19</code> · <code>TypeScript</code> · <code>Tailwind v4</code> · <code>Vite</code> · <code>Vitest</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Marcos-d2/pulse-api">Pulse API</a></h3>
+      <h3><a href="https://github.com/Marcos-d2/pulse-api">Pulse API</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/pulse-api/">Demo ↗</a></h3>
       <p>
         <a href="https://github.com/Marcos-d2/pulse-api/actions/workflows/ci.yml">
           <img src="https://github.com/Marcos-d2/pulse-api/actions/workflows/ci.yml/badge.svg" alt="CI Pulse API" />
         </a>
       </p>
-      <p>API REST em arquitetura em camadas para gestão de projetos, tarefas e métricas operacionais com autenticação JWT (HS256), validação Zod, rate limiting, SQLite nativo, OpenAPI 3.0 e Docker.</p>
+      <p>API REST em arquitetura em camadas para gestão de projetos, tarefas e analytics em SQL com autenticação JWT (HS256), Zod, rate limiting, SQLite, OpenAPI 3.0 e Docker.</p>
       <p><code>Node.js 22</code> · <code>TypeScript</code> · <code>Express</code> · <code>SQLite</code> · <code>Docker</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Marcos-d2/retail-etl-pipeline">Retail ETL Pipeline</a></h3>
+      <h3><a href="https://github.com/Marcos-d2/retail-etl-pipeline">Retail ETL Pipeline</a> · <a href="https://marcos-d2.github.io/myportfolio/demos/retail-etl/">Demo ↗</a></h3>
       <p>
         <a href="https://github.com/Marcos-d2/retail-etl-pipeline/actions/workflows/ci.yml">
           <img src="https://github.com/Marcos-d2/retail-etl-pipeline/actions/workflows/ci.yml/badge.svg" alt="CI Retail ETL" />
         </a>
       </p>
-      <p>Pipeline ETL de varejo com auditoria de Data Quality, modelagem dimensional Star Schema, 5 consultas SQL analíticas (MoM, RFM, Cohort, Curva ABC e Regional) e geração automática de relatório executivo HTML.</p>
+      <p>Pipeline ETL de varejo com Data Quality, modelagem dimensional Star Schema, 5 consultas SQL analíticas (MoM, RFM, Cohort, Curva ABC e Regional) e relatório executivo HTML.</p>
       <p><code>Python 3.12</code> · <code>SQL</code> · <code>Star Schema</code> · <code>Pytest</code> · <code>Ruff</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Marcos-d2/analise-vendas-python-sql">Análise de Vendas — Python, SQL &amp; BI</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Data_Analytics-Python_·_SQL_·_BI-0EA5E9?style=flat-square" alt="Data Analytics" />
-      </p>
-      <p>Projeto completo de análise comercial integrando tratamento de dados em Python, modelagem e consultas em SQL e visualização estratégica de indicadores no Power BI.</p>
-      <p><code>Python</code> · <code>SQL</code> · <code>Power BI</code> · <code>KPIs Comerciais</code></p>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  Veja também meu <a href="https://marcos-d2.github.io/myportfolio/"><strong>Portfólio Web ao vivo</strong></a> (<a href="https://github.com/Marcos-d2/myportfolio">repositório</a>).
+  Veja também <a href="https://github.com/Marcos-d2/analise-vendas-python-sql"><strong>Análise de Vendas (Python, SQL &amp; BI)</strong></a> (<a href="https://marcos-d2.github.io/myportfolio/demos/analise-vendas/">Demo</a>) e meu <a href="https://marcos-d2.github.io/myportfolio/"><strong>Portfólio Web com todas as 7 demos ao vivo</strong></a>.
 </div>
 
 ---
